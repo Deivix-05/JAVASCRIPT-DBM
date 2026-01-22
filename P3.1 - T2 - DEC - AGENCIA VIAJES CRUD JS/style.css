@@ -1,0 +1,46 @@
+.cuadro {
+    background-color: rgb(255, 255, 255);
+    width: 95%;
+    align-items: center;
+    margin-top: 1%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body {
+    background-color: rgb(231, 229, 229);
+}
+
+#selector-viajes{
+    width: 10%;
+    display: flex; 
+    margin-left: 40%;
+    margin-top: -2.8%;
+}
+
+.cuadro-general {
+    background-color: rgb(255, 255, 255);
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 20px;
+    margin-top: 6%;
+
+}
+
+#selector-reserva{
+    width: 10%;
+}
+
+#añadir {
+    margin-bottom: 1.8%;
+    
+}
+
+textarea {
+    border-radius: 10px;
+    width: 200px;
+    height: 37px;
+}
