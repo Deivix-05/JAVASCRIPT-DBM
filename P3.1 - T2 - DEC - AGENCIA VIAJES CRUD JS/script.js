@@ -1,5 +1,15 @@
 const clientes = [];
-class viaje {
+function agregarCliente(){
+    let nombre = document.getElementById("nombre").value;
+    let apellido = document.getElementById("apellido").value;
+    let email = document.getElementById("email").value;
+    let telefono = document.getElementById("nombre").value;
+
+    const cliente = new Cliente(nombre, apellido, email, telefono);
+    clientes.push(cliente);
+}
+console.log(clientes)
+class Viaje {
     constructor(codigo, destino, precio, disponibilidad = true) {
         this.codigo = codigo;
         this.destino = destino;
@@ -12,7 +22,7 @@ class viaje {
     }
 }
 
-class cliente {
+class Cliente {
     constructor(nombre, apellido, email, telefono) {
         this.nombre = nombre;
         this.apellido = apellido;
@@ -24,7 +34,7 @@ class cliente {
     }
 }
 
-class reserva {
+class Reserva {
     constructor(cliente, viaje) {
         this.cliente = cliente;
         this.viaje = viaje;
